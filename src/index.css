@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rgb-red: #E8251A;
+  --color-rgb-green: #27AE60;
+  --color-rgb-blue: #1565C0;
+  --color-rgb-dark: #0D1117;
+  --color-rgb-white: #FFFFFF;
+  --color-rgb-gray: #F5F5F5;
+  --color-rgb-gray-2: #888888;
+  --color-rgb-accent: #2196F3;
+  --color-whatsapp: #25D366;
+
+  --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Oswald', ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.12);
+  --shadow-lg: 0 16px 48px rgba(0,0,0,0.18);
+  --shadow-rgb: 0 8px 32px rgba(21, 101, 192, 0.25);
+}
+
+@layer utilities {
+  .text-shadow-sm {
+    text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+  }
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
